@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Grupo TCA | Excelencia en Salud Mental</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&amp;family=Inter:wght@300;400;500;600;700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2463eb",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                        "accent-gold": "#FBBF24",
+                        "charcoal": "#111827"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "playfair": ["Playfair Display", "serif"],
+                        "dmsans": ["DM Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .hero-glow {
+            background: radial-gradient(circle at 50% 50%, #fffbeb 0%, #f6f6f8 100%);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased overflow-x-hidden">
+<!-- Navigation -->
+<header class="fixed top-0 w-full z-50 px-6 py-4">
+<nav class="max-w-7xl mx-auto flex items-center justify-between bg-white/80 dark:bg-background-dark/80 backdrop-blur-md px-8 py-3 rounded-full border border-slate-200/50 dark:border-slate-800/50 shadow-sm">
+<div class="flex items-center gap-2">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl font-bold">clinical_notes</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-playfair font-bold tracking-tight">Grupo TCA</h2>
+</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-slate-600 dark:text-slate-300 text-sm font-medium hover:text-primary transition-colors" href="#inicio">Inicio</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-medium hover:text-primary transition-colors" href="#formacion">Formación</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-medium hover:text-primary transition-colors" href="#tratamientos">Tratamientos</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-medium hover:text-primary transition-colors" href="#equipo">Nuestro Equipo</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-primary hover:bg-blue-700 text-white text-sm font-bold px-6 py-2.5 rounded-full transition-all shadow-lg shadow-primary/20">
+                    Agenda Consulta
+                </button>
+</div>
+</nav>
+</header>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden hero-glow" id="inicio">
+<div class="absolute inset-0 z-0 opacity-40">
+<div class="absolute top-1/4 left-1/4 w-96 h-96 bg-accent-gold/20 rounded-full blur-[100px]"></div>
+<div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-primary/10 rounded-full blur-[100px]"></div>
+</div>
+<div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
+<h1 class="text-5xl md:text-7xl font-playfair font-black text-slate-900 leading-[1.1] mb-8">
+                Cuidado <span class="relative inline-block">
+                    Personalizado
+                    <svg class="absolute -bottom-2 left-0 w-full" fill="none" viewbox="0 0 300 12" xmlns="http://www.w3.org/2000/svg">
+<path d="M2.5 9.5C50.5 4.5 150.5 1.5 297.5 9.5" stroke="#FBBF24" stroke-linecap="round" stroke-width="4"></path>
+</svg>
+</span> en cada etapa de la vida
+            </h1>
+<p class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto mb-12 font-dmsans">
+                Especialistas en Psiquiatría, Psicología y Nutrición con un enfoque integral y humano en el corazón de Buenos Aires.
+            </p>
+<div class="flex flex-wrap justify-center gap-4">
+<div class="glass-card px-8 py-6 rounded-xl shadow-xl flex items-center gap-4 transform -rotate-2 hover:rotate-0 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl">psychology</span>
+<span class="font-bold text-slate-800">Psiquiatría</span>
+</div>
+<div class="glass-card px-8 py-6 rounded-xl shadow-xl flex items-center gap-4 transform translate-y-4 hover:translate-y-0 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl">favorite</span>
+<span class="font-bold text-slate-800">Psicología</span>
+</div>
+<div class="glass-card px-8 py-6 rounded-xl shadow-xl flex items-center gap-4 transform rotate-2 hover:rotate-0 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl">nutrition</span>
+<span class="font-bold text-slate-800">Nutrición</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Formación Section -->
+<section class="py-24 px-6 max-w-7xl mx-auto" id="formacion">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="space-y-6">
+<span class="text-primary font-bold tracking-widest uppercase text-sm">Nuestra Base</span>
+<h2 class="text-4xl md:text-5xl font-playfair font-bold text-slate-900 dark:text-slate-100">Excelencia Académica</h2>
+<p class="text-lg text-slate-600 dark:text-slate-400 font-dmsans leading-relaxed">
+                    Nuestra formación respalda cada tratamiento. Profesionales formados en las instituciones más prestigiosas del país, garantizando un abordaje basado en la evidencia y la constante actualización científica.
+                </p>
+<div class="pt-4">
+<button class="flex items-center gap-2 text-primary font-bold group">
+                        Ver currículum del equipo
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="relative">
+<div class="bg-blue-50 dark:bg-slate-800/50 rounded-xl p-12 aspect-square flex flex-col justify-center items-center gap-8 overflow-hidden">
+<div class="absolute top-10 left-10 bg-white dark:bg-slate-700 shadow-lg px-6 py-3 rounded-full flex items-center gap-3 animate-bounce">
+<span class="material-symbols-outlined text-primary">school</span>
+<span class="font-bold text-sm">UBA Medicina</span>
+</div>
+<div class="bg-white dark:bg-slate-700 shadow-2xl p-10 rounded-full z-10">
+<span class="material-symbols-outlined text-primary text-7xl">workspace_premium</span>
+</div>
+<div class="absolute bottom-10 right-10 bg-white dark:bg-slate-700 shadow-lg px-6 py-3 rounded-full flex items-center gap-3 animate-pulse">
+<span class="material-symbols-outlined text-primary">local_hospital</span>
+<span class="font-bold text-sm">Fleni</span>
+</div>
+<div class="absolute top-1/2 -left-4 bg-white dark:bg-slate-700 shadow-lg px-6 py-3 rounded-full flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">medical_services</span>
+<span class="font-bold text-sm">Hospital Borda</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Tratamientos Section -->
+<section class="py-24 px-6 bg-slate-50 dark:bg-slate-900/20" id="tratamientos">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-playfair font-bold mb-4">Abordajes Especializados</h2>
+<p class="text-slate-600 dark:text-slate-400">Un camino diseñado para tu bienestar integral.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+<!-- Card 01 -->
+<div class="bg-blue-100 dark:bg-blue-900/30 p-8 rounded-xl h-80 flex flex-col justify-between hover:scale-105 transition-transform cursor-pointer">
+<span class="text-4xl font-black text-blue-400/50">01</span>
+<div>
+<h3 class="text-xl font-bold mb-2">Evaluación</h3>
+<p class="text-sm text-blue-800 dark:text-blue-200">Diagnóstico integral inicial para entender tus necesidades.</p>
+</div>
+</div>
+<!-- Card 02 -->
+<div class="bg-yellow-100 dark:bg-yellow-900/30 p-8 rounded-xl h-80 flex flex-col justify-between hover:scale-105 transition-transform cursor-pointer">
+<span class="text-4xl font-black text-yellow-400/50">02</span>
+<div>
+<h3 class="text-xl font-bold mb-2">Terapia Individual</h3>
+<p class="text-sm text-yellow-800 dark:text-yellow-200">Enfoque psicoterapéutico adaptado a cada paciente.</p>
+</div>
+</div>
+<!-- Card 03 -->
+<div class="bg-green-100 dark:bg-green-900/30 p-8 rounded-xl h-80 flex flex-col justify-between hover:scale-105 transition-transform cursor-pointer">
+<span class="text-4xl font-black text-green-400/50">03</span>
+<div>
+<h3 class="text-xl font-bold mb-2">Plan Nutricional</h3>
+<p class="text-sm text-green-800 dark:text-green-200">Equilibrio alimenticio guiado por especialistas.</p>
+</div>
+</div>
+<!-- Card 04 -->
+<div class="bg-purple-100 dark:bg-purple-900/30 p-8 rounded-xl h-80 flex flex-col justify-between hover:scale-105 transition-transform cursor-pointer">
+<span class="text-4xl font-black text-purple-400/50">04</span>
+<div>
+<h3 class="text-xl font-bold mb-2">Seguimiento</h3>
+<p class="text-sm text-purple-800 dark:text-purple-200">Monitoreo continuo para asegurar la evolución.</p>
+</div>
+</div>
+<!-- Card 05 -->
+<div class="bg-pink-100 dark:bg-pink-900/30 p-8 rounded-xl h-80 flex flex-col justify-between hover:scale-105 transition-transform cursor-pointer">
+<span class="text-4xl font-black text-pink-400/50">05</span>
+<div>
+<h3 class="text-xl font-bold mb-2">Grupos de Apoyo</h3>
+<p class="text-sm text-pink-800 dark:text-pink-200">Espacios de contención colectiva y compartida.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Nuestro Equipo Section -->
+<section class="py-24 px-6 max-w-7xl mx-auto" id="equipo">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-2xl">
+<span class="text-primary font-bold tracking-widest uppercase text-sm">Nuestro Equipo</span>
+<h2 class="text-4xl md:text-5xl font-playfair font-bold mt-4">Profesionales Comprometidos</h2>
+</div>
+</div>
+<div class="grid md:grid-cols-3 gap-12">
+<!-- Profesional 1 -->
+<div class="group">
+<div class="relative overflow-hidden rounded-xl aspect-[4/5] mb-6 grayscale hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" data-alt="Doctor portrait specialized in psychiatry" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwz0I3bGYWQ2po5O5K25iEHBO0pCEaYjikd-JBor0JJKTjCcUu4PytL4xYceMYKe1pfUlevtpQvcXS5PoQU0SnAPEkXDzf_y1TMZ_QQ_XQktVEH3WFGeZZ3Ft8WZ8leESgLRhVN5E4St5wfnBTA1aU8M_foWKhCOaxuH5qyUj9uSO9AN0aNYIAZuIQ9CjfNu1tMHtGJpqy-WBmdH1wx8aXjUOT7ub6roCSHJH27ePKsf_u2ozxNLwJ6uE5ErnBbTQdgQoAg1U0X2s"/>
+</div>
+<h3 class="text-2xl font-playfair font-bold">Dr. Alejandro Gómez</h3>
+<p class="text-primary font-dmsans font-medium uppercase tracking-wider text-sm">Médico Psiquiatra - Director</p>
+</div>
+<!-- Profesional 2 -->
+<div class="group">
+<div class="relative overflow-hidden rounded-xl aspect-[4/5] mb-6 grayscale hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" data-alt="Psychologist professional smiling portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf4DCLWivq-xZ0Ly4saN7wdkhWAdd1Pjf-7T1WlwDL0bbBPPvjSdWqTT1_ttIyh9WWyUDDmKcb2otxTrJuw_R2rtQ_AmjEFjmXJ5PsmfYGbS_AYu7gDI9H7yMVHjTiqAHYN8aEk8TK0HpRZAM0KHenad0DEVMDxhBH_K2yij22Z71g95eWelNwYFvA03zLbxo0bGnfBGJooolgVekOygDrcbPLlanEJWmokxMCn_yPlNjqNQBWlaIXKfGmNaUkk-S1cl2tQBuBre8"/>
+</div>
+<h3 class="text-2xl font-playfair font-bold">Lic. Elena Rossi</h3>
+<p class="text-primary font-dmsans font-medium uppercase tracking-wider text-sm">Psicóloga Clínica - Especialista TCA</p>
+</div>
+<!-- Profesional 3 -->
+<div class="group">
+<div class="relative overflow-hidden rounded-xl aspect-[4/5] mb-6 grayscale hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" data-alt="Medical nutritionist professional looking forward" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrxllb6rh-hDAxoWxsUD3juY649BTZMlBkHI9p5748DhYOHuYe4BdT2QeMExGrSQwgjLhqrOsu5kcShkD6DiOA63A4TaMuniYmlhWMFpT52yCBqPpxhrTa0cyq9qQrF6ZBbQ3Zw7MF38ZIauRAgN7mPCXYn_YnDmGVZMik7GKpTl5mywuFjwc6MJQHoyz6YoGhfxALSe5P0aINkh-pypROyXPw3sGjnh4zzxTEpBgwN4ijMyWlTqTDK7JmU2VBXvYv69dp9PjPO48"/>
+</div>
+<h3 class="text-2xl font-playfair font-bold">Dr. Julián Martínez</h3>
+<p class="text-primary font-dmsans font-medium uppercase tracking-wider text-sm">Médico Nutricionista</p>
+</div>
+</div>
+</section>
+<!-- Booking & Contact Section -->
+<section class="py-24 px-6 bg-slate-50 dark:bg-slate-900/50" id="contacto">
+<div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12">
+<!-- Scheduler Mockup -->
+<div class="bg-white dark:bg-slate-800 rounded-xl p-8 shadow-2xl border border-slate-100 dark:border-slate-700">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-xl font-bold">Agenda tu consulta</h3>
+<div class="flex gap-2">
+<button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-700 rounded-full transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-700 rounded-full transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="mb-6">
+<p class="text-sm font-bold text-slate-400 uppercase tracking-widest mb-4">Mayo 2024</p>
+<div class="grid grid-cols-7 gap-2 text-center text-sm mb-4">
+<span class="text-slate-400">LU</span><span class="text-slate-400">MA</span><span class="text-slate-400">MI</span><span class="text-slate-400">JU</span><span class="text-slate-400">VI</span><span class="text-slate-400">SA</span><span class="text-slate-400">DO</span>
+<div class="p-2 text-slate-300">28</div><div class="p-2 text-slate-300">29</div><div class="p-2 text-slate-300">30</div>
+<div class="p-2 hover:bg-primary/10 rounded-lg cursor-pointer transition-colors">1</div>
+<div class="p-2 hover:bg-primary/10 rounded-lg cursor-pointer transition-colors">2</div>
+<div class="p-2 hover:bg-primary/10 rounded-lg cursor-pointer transition-colors">3</div>
+<div class="p-2 hover:bg-primary/10 rounded-lg cursor-pointer transition-colors">4</div>
+<div class="p-2 bg-primary text-white rounded-lg font-bold">5</div>
+<div class="p-2 hover:bg-primary/10 rounded-lg cursor-pointer transition-colors">6</div>
+<div class="p-2 hover:bg-primary/10 rounded-lg cursor-pointer transition-colors">7</div>
+</div>
+</div>
+<div>
+<p class="text-sm font-bold text-slate-400 uppercase tracking-widest mb-4">Horarios Disponibles</p>
+<div class="grid grid-cols-3 gap-3">
+<button class="py-3 px-4 rounded-xl border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all">09:00 AM</button>
+<button class="py-3 px-4 rounded-xl border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all">11:30 AM</button>
+<button class="py-3 px-4 rounded-xl border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all">04:00 PM</button>
+</div>
+</div>
+</div>
+<!-- Contact Form -->
+<div class="flex flex-col justify-center px-6">
+<h2 class="text-4xl font-playfair font-bold mb-6">¿Dudas o Consultas?</h2>
+<p class="text-slate-600 dark:text-slate-400 mb-8">Déjanos tu mensaje y un especialista se pondrá en contacto contigo en las próximas 24 horas.</p>
+<form class="space-y-6">
+<div>
+<label class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-2">Nombre completo</label>
+<input class="w-full px-6 py-4 rounded-xl bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 focus:ring-primary focus:border-primary" placeholder="Ej. Juan Pérez" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-2">Email</label>
+<input class="w-full px-6 py-4 rounded-xl bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 focus:ring-primary focus:border-primary" placeholder="email@ejemplo.com" type="email"/>
+</div>
+<div>
+<label class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-2">Mensaje</label>
+<textarea class="w-full px-6 py-4 rounded-xl bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 focus:ring-primary focus:border-primary" placeholder="¿Cómo podemos ayudarte?" rows="4"></textarea>
+</div>
+<button class="w-full bg-primary hover:bg-blue-700 text-white font-bold py-4 rounded-xl shadow-xl transition-all">Enviar Mensaje</button>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-charcoal text-white pt-24 pb-12 px-6">
+<div class="max-w-7xl mx-auto">
+<div class="grid md:grid-cols-4 gap-12 mb-16">
+<div class="col-span-2 space-y-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">clinical_notes</span>
+<h2 class="text-3xl font-playfair font-bold">Grupo TCA</h2>
+</div>
+<p class="text-slate-400 max-w-sm font-dmsans">
+                        Especialistas en la salud mental con base en la excelencia académica y el trato humanizado.
+                    </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">contact_mail</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6">Navegación</h4>
+<ul class="space-y-4 text-slate-400 text-sm">
+<li><a class="hover:text-white transition-colors" href="#inicio">Inicio</a></li>
+<li><a class="hover:text-white transition-colors" href="#formacion">Formación</a></li>
+<li><a class="hover:text-white transition-colors" href="#tratamientos">Tratamientos</a></li>
+<li><a class="hover:text-white transition-colors" href="#equipo">Nuestro Equipo</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Ubicación</h4>
+<p class="text-slate-400 text-sm leading-relaxed">
+                        Recoleta, Buenos Aires<br/>
+                        Argentina<br/><br/>
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">location_on</span>
+                            Buenos Aires, Argentina
+                        </span>
+</p>
+</div>
+</div>
+<div class="pt-12 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-6 text-slate-500 text-xs">
+<p>© 2024 Grupo TCA. Todos los derechos reservados.</p>
+<div class="flex gap-8">
+<a class="hover:text-white" href="#">Política de Privacidad</a>
+<a class="hover:text-white" href="#">Términos y Condiciones</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
